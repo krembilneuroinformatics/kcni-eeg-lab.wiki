@@ -1,12 +1,12 @@
 ## Devices
-* Signal acquisition
+#### Signal acquisition
    * BioSemi EEG
    * Mobile EEG:
        * Muse(s)
        * Neurosity Crown
        * OpenBCI
        * g.tec Unicorn
-* Neuromodulation
+#### Neuromodulation
    * tDCS
 
-- Instructions to use each device is to be included here.
+- Instructions to use each device, along with its properties and limitations are to be included here.
