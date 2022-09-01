@@ -5,8 +5,10 @@ This is the documentation pertaining to the EEG lab at the Krembil Centre for Ne
 **Location**: 250 College St, Toronto, ON. Room 604.
 
 Sections for it to include:
+
 * [Experiments](https://github.com/krembilneuroinformatics/kcni-eeg-lab/wiki/Experiments):
    * With links to all SOPs for ongoing experiments.
+
 * [Devices](https://github.com/krembilneuroinformatics/kcni-eeg-lab/wiki/Devices):
    * BioSemi EEG
    * Mobile EEG:
@@ -15,6 +17,7 @@ Sections for it to include:
        * OpenBCI
        * g.tec Unicorn
    * tDCS
+
 * [Project management](https://github.com/krembilneuroinformatics/kcni-eeg-lab/wiki/Project-Management):
    * Recurring tasks and how they are to be done.
    * Operations of this repo
