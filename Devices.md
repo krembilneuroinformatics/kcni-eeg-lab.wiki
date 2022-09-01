@@ -1,4 +1,3 @@
-## Devices
 #### Signal acquisition
    * BioSemi EEG
    * Mobile EEG:
